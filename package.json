@@ -9,7 +9,7 @@
     "test": "node test"
   },
   "dependencies": {
-    "@azure/identity": "^1.0.2",
+    "@azure/identity": "^4.2.1",
     "@azure/keyvault-secrets": "^4.0.2",
     "@azure/storage-blob": "^12.1.0",
     "cheerio": "^1.0.0-rc.3",
