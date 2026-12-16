@@ -9,15 +9,15 @@
     "test": "node test"
   },
   "dependencies": {
-    "@azure/identity": "^1.0.2",
-    "@azure/keyvault-secrets": "^4.0.2",
-    "@azure/storage-blob": "^12.1.0",
+    "@azure/identity": "^4.14.1",
+    "@azure/keyvault-secrets": "^4.12.0",
+    "@azure/storage-blob": "^12.34.0",
     "cheerio": "^1.0.0-rc.3",
     "common-tags": "^1.8.0",
     "dotenv": "^8.2.0",
     "install": "^0.13.0",
     "node-fetch": "^2.6.0",
-    "npm": "^6.14.6"
+    "npm": "^12.2.3"
   },
   "devDependencies": {
     "standard": "^14.3.1",
